@@ -33,8 +33,8 @@ Test command in each fork: `python3 -m unittest discover -s eudeploy -p "test_*.
 - Slack #internal C0BHUMVR9FH: ts 1798714911.432619.
 - Outreach drafts only in Google Doc 1nNm5Yke6sh7KKdLph2LQ7eGrupE_9xvWGZP61vKjlXY (not sent).
 
-## Apps touched (14/36)
+## Apps touched (13/36)
 
-Touched: GitHub, Google Sheets, Notion, Linear, Jira, Slack, Gmail (profile read), Google Calendar (event list read), Google Tasks (task list read), Google Docs (outreach drafts doc), Google Drive (file search), Tavily (buyer search), Sentry (project list read), Grafana (dashboard search read).
+Touched: GitHub, Google Sheets, Notion, Linear, Jira, Slack, Gmail (profile read), Google Calendar (event list read), Google Tasks (task list read), Google Docs (outreach drafts doc), Tavily (buyer search), Sentry (project list read), Grafana (dashboard search read).
 
-Not touched (22): Adafruit IO, Canva, Discord, Docker Hub, Figma, Firecrawl, GitLab, Google Analytics, Gumroad, HubSpot, Hugging Face, Instagram, Kaggle, LinkedIn, Nasa, Neon, Outlook, PostHog, Reddit, Roboflow, Whop, YouTube. Reasons: no role in today's fork/rebrand/logging work, or public-posting/CRM-write channels are drafts-only today; Docker Hub skipped because there is no Docker daemon or image to push; Neon/Grafana write not needed for a code-only upgrade day.
+Not touched (23): Adafruit IO, Canva, Discord, Docker Hub, Figma, Firecrawl, GitLab, Google Analytics, Google Drive (read failed: the connected account lacks the permission), Gumroad, HubSpot, Hugging Face, Instagram, Kaggle, LinkedIn, Nasa, Neon, Outlook, PostHog, Reddit, Roboflow, Whop, YouTube. Reasons: no role in today's fork/rebrand/logging work; public-posting and CRM writes are drafts-only today; Docker Hub skipped because there is no Docker daemon or image to push; Neon/Grafana write not needed for a code-only upgrade day.
